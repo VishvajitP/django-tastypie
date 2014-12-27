@@ -5,6 +5,7 @@
 
 """Validate Javascript Identifiers for use as JSON-P callback parameters."""
 from __future__ import unicode_literals
+import utils.session
 import re
 
 from unicodedata import category
