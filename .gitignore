@@ -11,3 +11,5 @@ tests/tastypie.db
 .tox
 env
 env3
+config.bat
+node_modules
