@@ -9,3 +9,5 @@ MANIFEST
 tests/tastypie.db
 .buildinfo
 .tox
+config.bat
+node_modules
